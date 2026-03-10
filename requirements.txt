@@ -1,0 +1,14 @@
+streamlit
+pandas
+folium
+streamlit-folium
+google-generativeai
+python-dotenv
+plotly
+geopy
+Pillow
+bcrypt
+streamlit-js-eval
+streamlit-audiorec
+SpeechRecognition
+requests
