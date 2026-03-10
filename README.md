@@ -1,8 +1,4 @@
-# GHMC Grievance Portal 🏛️
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://cgta-ghmc.streamlit.app)
-
-**Live Demo:** [https://cgta---ghmc-ecttps6u4qbwzpwdnrfpyc.streamlit.app](https://cgta---ghmc-ecttps6u4qbwzpwdnrfpyc.streamlit.app)
 
 An AI-powered Integrated Grievance Redressal System for the Greater Hyderabad Municipal Corporation.
 
