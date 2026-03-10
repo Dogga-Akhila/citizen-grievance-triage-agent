@@ -1,8 +1,7 @@
-
-
 An AI-powered Integrated Grievance Redressal System for the Greater Hyderabad Municipal Corporation.
 
 ## 🔗 Live Demo / Access
+https://citizen-grievance-triage-agent-nsfrrv7xfk74bc9nhsxqdf.streamlit.app/
 
 **Local Access:**
 You can access the running application directly via your browser at:
